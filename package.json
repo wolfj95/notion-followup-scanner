@@ -1,0 +1,21 @@
+{
+  "name": "notion-followup-scanner",
+  "version": "1.0.0",
+  "description": "Automatically scan Notion workspace for follow-up items",
+  "main": "scanner.js",
+  "scripts": {
+    "start": "node scanner.js",
+    "scan": "node scanner.js"
+  },
+  "dependencies": {
+    "@notionhq/client": "^2.2.15",
+    "dotenv": "^17.2.2"
+  },
+  "keywords": [
+    "notion",
+    "automation",
+    "productivity"
+  ],
+  "author": "You",
+  "license": "MIT"
+}
